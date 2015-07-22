@@ -1,4 +1,4 @@
-# 开篇：java tostring()用法
+````# 开篇：java tostring()用法
 ---
 ### toString（）方法
 
@@ -200,4 +200,5 @@ public class TestBean extends BaseBean{
 ```
 >结果：
 >{name:张三}{age:9}
+
 
