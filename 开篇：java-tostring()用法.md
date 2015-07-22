@@ -1,4 +1,4 @@
-````# 开篇：java tostring()用法
+# 开篇：java tostring()用法
 ---
 ### toString（）方法
 
@@ -119,6 +119,7 @@ This is Hamster #1
 
 ###3．一个实现toString()的通用的Bean-工具方法
 >在作一个项目时发现,许多bean需要实现toString()方法,就实现一个通用的bean,然后通过其他继承即可。
+
 ```java
 package tostring;
 
